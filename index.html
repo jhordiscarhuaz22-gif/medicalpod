@@ -747,7 +747,8 @@ const MOLESTIAS = [
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const soles = n => "S/ " + n.toFixed(2);
 const waURL = msg => `https://wa.me/${CLINICA.whatsapp}?text=${encodeURIComponent(msg)}`;
-$$(".js-wa").forEach(a => { a.href = waURL("Hola MedicalPod, quisiera información."); a.target = "_blank"; a.rel = "noopener"; });
+const MSG_WA = "¡Hola MedicalPod! 👋 Vi su página web y me gustaría agendar una cita para que revisen mis pies. ¿Qué horarios tienen disponibles esta semana?";
+$$(".js-wa").forEach(a => { a.href = waURL(MSG_WA); a.target = "_blank"; a.rel = "noopener"; });
 const toast = t => { const el = $("#toast"); el.textContent = t; el.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(()=>el.classList.remove("show"),2600); };
 addEventListener("scroll", () => { document.body.classList.toggle("past-hero", scrollY > innerHeight*.7); document.body.classList.toggle("scrolled", scrollY > 90); }, {passive:true});
 
@@ -811,7 +812,7 @@ $("#sendOrder").addEventListener("click", () => {
   $("#f-cnombre").classList.toggle("bad", badN); $("#f-cdir").classList.toggle("bad", badD);
   if (badN || badD){ toast("Completa los datos marcados en rojo."); return; }
   const it = items(), total = it.reduce((a,{p,q})=>a+p.precio*q,0);
-  const L = ["Hola MedicalPod, quisiera hacer este pedido:",""];
+  const L = ["¡Hola MedicalPod! 🛍️ Quiero hacer este pedido desde su tienda web:",""];
   it.forEach(({p,q}) => L.push(`- ${q} x ${p.nombre} (${p.pres})${p.precio>0 ? `: ${soles(p.precio*q)}` : ": precio a consultar"}`));
   L.push("", `Total referencial: ${soles(total)}`, `Nombre: ${nombre}`, `Entrega: ${ent}${ent==="Delivery" ? `, ${dir}` : ""}`);
   window.open(waURL(L.join("\n")), "_blank", "noopener"); toast("Abriendo WhatsApp con tu pedido");
@@ -894,7 +895,7 @@ function datos(){ return { nombre:$("#nombre").value.trim().replace(/\s+/g," "),
   quien:val("optQuien"), serv:val("optServ"), vez:val("optVez"), coment:$("#coment").value.trim(),
   fecha: st.fecha ? fechaLarga(st.fecha) : "", hora: st.hora!=null ? fmtHora(st.hora) : "" }; }
 function mensaje(x){
-  const L = ["Hola MedicalPod, quisiera reservar una cita.",""];
+  const L = ["¡Hola MedicalPod! 👋 Quiero reservar una cita desde su página web:",""];
   L.push(`Paciente: ${x.nombre}${x.edad?` (${x.edad} años)`:""}`);
   if (x.quien==="Para un familiar") L.push("La cita es para un familiar.");
   L.push(`Celular: ${fmtCel(x.cel)}`, `Motivo: ${x.serv}`, `Fecha: ${x.fecha}`, `Hora: ${x.hora}`);
