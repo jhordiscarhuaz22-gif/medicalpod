@@ -11,7 +11,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
 <link rel="apple-touch-icon" href="/img/icon-192.png">
-<link rel="preload" as="image" href="img/atencion.webp">
+<link rel="preload" as="image" href="img/control.webp">
 <meta property="og:title" content="MedicalPod | Podología Clínica en Ate, Lima">
 <meta property="og:description" content="Experiencia y tecnología al servicio de tus pies. Reserva tu cita en línea.">
 <meta property="og:type" content="website">
@@ -630,7 +630,7 @@
   .t-res{padding:0;overflow:hidden;justify-content:flex-start;gap:0}
   .t-res>img{width:100%;flex:1 1 190px;min-height:190px;height:0;object-fit:cover;display:block}
   .t-res>div{padding:clamp(1.3rem,2.4vw,1.9rem);display:flex;flex-direction:column;gap:.95rem}
-  #visita{background:#fff}.pasos li:nth-child(2)>img{object-position:50% 0}
+  #visita{background:#fff}
   #preguntas{padding-top:0}
   .pasos{gap:1rem}.pasos::before{display:none}
   .pasos li,.pasos li:last-child{border-radius:20px;overflow:hidden;background:var(--brand);color:var(--deep-2);padding:0;min-height:0;display:flex;flex-direction:column}
@@ -671,6 +671,13 @@
     .catalog{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.pcard{padding:.7rem}.pcard .pf{flex-direction:column;align-items:stretch;gap:.5rem}.pcard .add{width:100%;min-height:44px}
     .lado figure{min-height:220px}.faq-foto{min-height:400px}
   }
+
+  /* cada foto una sola vez */
+  .t-res{justify-content:center}.t-res>div{gap:1.25rem;padding:clamp(1.5rem,3vw,2.6rem)}
+  .t-res h3{font-size:clamp(1.8rem,3.4vw,2.7rem);font-weight:800;letter-spacing:-.03em}.t-res dl{gap:1.2rem;font-size:1.1rem}
+  .gal{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:460px!important;grid-template-areas:none!important}
+  .gal figure{grid-area:auto!important}
+  @media (max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:none!important;grid-auto-rows:240px}.gal figure:last-child{grid-column:1/-1!important}}
 </style>
 </head>
 <body>
@@ -737,10 +744,10 @@
   <div class="wrap">
     <div class="head-c"><h2>Así es tu visita</h2><p>Dura entre 30 y 60 minutos, según el tratamiento.</p></div>
     <ol class="pasos">
-      <li><img src="img/recepcion.webp" alt="Recepción de MedicalPod" loading="lazy"><div><b>1</b><h3>Reservas</h3><p>Eliges día y hora en la web. Te confirmamos por WhatsApp.</p></div></li>
-      <li><img src="img/atencion.webp" alt="Zeyda evaluando los pies de una paciente" loading="lazy"><div><b>2</b><h3>Te evaluamos</h3><p>Revisamos tus pies y te explicamos qué tienes.</p></div></li>
-      <li><img src="img/unero.webp" alt="Tratamiento en MedicalPod" loading="lazy"><div><b>3</b><h3>Te tratamos</h3><p>Con instrumental esterilizado y material de un solo uso.</p></div></li>
-      <li><img src="img/s-profilaxis.webp" alt="Pie después de la atención" loading="lazy"><div><b>4</b><h3>Te cuidas en casa</h3><p>Te llevas indicaciones claras y sabes si necesitas control.</p></div></li>
+      <li><img src="img/n-reserva.webp" alt="Persona reservando desde su celular" loading="lazy"><div><b>1</b><h3>Reservas</h3><p>Eliges día y hora en la web. Te confirmamos por WhatsApp.</p></div></li>
+      <li><img src="img/n-evaluacion.webp" alt="Evaluación en consulta" loading="lazy"><div><b>2</b><h3>Te evaluamos</h3><p>Revisamos tus pies y te explicamos qué tienes.</p></div></li>
+      <li><img src="img/p-renovados.webp" alt="Tratamiento con instrumental podológico" loading="lazy"><div><b>3</b><h3>Te tratamos</h3><p>Con instrumental esterilizado y material de un solo uso.</p></div></li>
+      <li><img src="img/n-casa.webp" alt="Cuidado de los pies en casa" loading="lazy"><div><b>4</b><h3>Te cuidas en casa</h3><p>Te llevas indicaciones claras y sabes si necesitas control.</p></div></li>
     </ol>
   </div>
 </section>
@@ -823,9 +830,7 @@
     <div class="gal">
       <figure class="g1"><img src="img/profilaxis.webp" alt="Profilaxis podal en MedicalPod" loading="lazy"></figure>
       <figure class="g2"><img src="img/unero.webp" alt="Tratamiento de uñero" loading="lazy"></figure>
-      <figure class="g3"><img src="img/consultorio.webp" alt="Consultorio de MedicalPod" loading="lazy"></figure>
-      <figure class="g4"><img src="img/control.webp" alt="Atención podológica terminada" loading="lazy"></figure>
-      <figure class="g5"><img src="img/podologa.webp" alt="Podóloga de MedicalPod" loading="lazy"></figure>
+      <figure class="g4"><img src="img/hero.webp" alt="Zeyda evaluando los pies de una paciente" loading="lazy"></figure>
     </div>
     <p class="gal-more"><a class="btn btn-sec js-ig" href="#" target="_blank" rel="noopener">Ver más en Instagram</a></p>
   </div>
@@ -880,7 +885,7 @@
       <div><h4>Visítanos</h4><p class="js-dir"></p><p class="js-hor"></p></div>
       <div><h4>Contáctanos</h4><p><a class="js-tel-a" href="#"></a></p><p><a class="js-mailto js-mail-t" href="#"></a></p><a class="btn btn-wa sm js-wa" href="#">WhatsApp</a></div>
     </div>
-    <p class="copy">© <span id="yr"></span> MedicalPod. Todos los derechos reservados.</p>
+    <p class="copy">© <span id="yr"></span> MedicalPod. Todos los derechos reservados. Algunas fotos son referenciales (Unsplash).</p>
   </div>
 </footer>
 
@@ -943,11 +948,11 @@ const PRODUCTOS = [
 
 const SERVICIOS = [
   ["Profilaxis podal","Limpieza general: corte y fresado de uñas, retiro de durezas e hidratación.","img/s-profilaxis.webp","estrella"],
-  ["Uñeros","Tratamiento de la uña encarnada (onicocriptosis) y prevención de recaídas.","img/s-uneros.webp","una"],
-  ["Hongos en uñas y piel","Tratamiento de la onicomicosis y el pie de atleta.","img/s-hongos.webp","gota"],
-  ["Callos y durezas","Retiro de helomas y durezas, y orientación sobre el calzado.","img/s-callos.webp","pie"],
-  ["Verrugas plantares","Diagnóstico y tratamiento del papiloma plantar por sesiones.","img/s-verrugas.webp","lupa"],
-  ["Pie diabético y tercera edad","Cuidado preventivo, corte seguro de uñas y controles periódicos.","img/s-diabetico.webp","escudo"],
+  ["Uñeros","Tratamiento de la uña encarnada (onicocriptosis) y prevención de recaídas.","img/n-uneros.webp","una"],
+  ["Hongos en uñas y piel","Tratamiento de la onicomicosis y el pie de atleta.","img/n-hongos.webp","gota"],
+  ["Callos y durezas","Retiro de helomas y durezas, y orientación sobre el calzado.","img/n-callos.webp","pie"],
+  ["Verrugas plantares","Diagnóstico y tratamiento del papiloma plantar por sesiones.","img/n-verrugas.webp","lupa"],
+  ["Pie diabético y tercera edad","Cuidado preventivo, corte seguro de uñas y controles periódicos.","img/n-diabetico.webp","escudo"],
   ["Ozonoterapia y láser","Tecnología de apoyo para hongos y otras afecciones de la piel y las uñas.","img/s-ozono.webp","gota"],
   ["Podología infantil","Cuidado de los pies de los más pequeños, con paciencia y en un ambiente amable.","img/p-infantil.webp","estrella"]
 ];
@@ -961,16 +966,16 @@ const ICONOS = {
 };
 /* PROMOCIONES publicadas en sus redes — confirmar vigencia. Para ocultar una, bórrala. */
 const PROMOS = [
-  {t:"Promo Pies Renovados", img:"img/p-renovados.webp", d:"Profilaxis podal + exfoliación.", precio:"50.00", nota:"Solo de lunes a viernes"},
-  {t:"Promo para dos", img:"img/p-dos.webp", d:"2 tratamientos podológicos integrales. Ven con un amigo, familiar o pareja.", precio:"70.00", nota:"Solo de lunes a viernes"},
-  {t:"Paquete infantil", img:"img/p-infantil.webp", d:"Consulta + profilaxis completa para los más pequeños.", precio:"34.90", nota:"Solo de lunes a viernes"}
+  {t:"Promo Pies Renovados", img:"img/n-renovados.webp", d:"Profilaxis podal + exfoliación.", precio:"50.00", nota:"Solo de lunes a viernes"},
+  {t:"Promo para dos", img:"img/n-dos.webp", d:"2 tratamientos podológicos integrales. Ven con un amigo, familiar o pareja.", precio:"70.00", nota:"Solo de lunes a viernes"},
+  {t:"Paquete infantil", img:"img/n-infantil.webp", d:"Consulta + profilaxis completa para los más pequeños.", precio:"34.90", nota:"Solo de lunes a viernes"}
 ];
 const MOLESTIAS = [
   {t:"Dolor al costado de la uña",img:"img/s-uneros.webp",n:"Posible uña encarnada (uñero)",s:"Dolor, enrojecimiento o hinchazón al costado de la uña, sobre todo en el dedo gordo.",h:"Retiramos la parte de la uña que se clava y te indicamos cómo evitar que vuelva.",serv:"Uñeros",prod:["kit"]},
   {t:"Uñas amarillas o gruesas",img:"img/s-hongos.webp",n:"Posibles hongos en las uñas",s:"Uñas amarillas, engrosadas, quebradizas o con mal olor.",h:"Limpiamos y fresamos la uña, indicamos el tratamiento y hacemos controles.",serv:"Hongos en uñas y piel",prod:["talco","spray"]},
   {t:"Piel dura que duele al pisar",img:"img/s-callos.webp",n:"Callos y durezas",s:"Zonas de piel gruesa en la planta o los dedos que molestan al caminar.",h:"Retiramos la dureza y te orientamos sobre calzado y zonas de presión.",serv:"Callos y durezas",prod:["plantillas","crema-urea"]},
   {t:"Un punto duro en la planta",img:"img/s-verrugas.webp",n:"Posible verruga plantar",s:"Un punto duro, a veces con puntitos negros, que duele al apretarlo.",h:"Confirmamos el diagnóstico y la tratamos por sesiones.",serv:"Verrugas plantares",prod:[]},
-  {t:"Talones secos o agrietados",img:"img/p-renovados.webp",n:"Talón agrietado",s:"Grietas y piel muy seca en el talón; a veces duelen o sangran.",h:"Retiramos las durezas e hidratamos la zona.",serv:"Profilaxis podal",prod:["balsamo","crema-urea"]},
+  {t:"Talones secos o agrietados",img:"img/n-talones.webp",n:"Talón agrietado",s:"Grietas y piel muy seca en el talón; a veces duelen o sangran.",h:"Retiramos las durezas e hidratamos la zona.",serv:"Profilaxis podal",prod:["balsamo","crema-urea"]},
   {t:"Tengo diabetes",img:"img/s-diabetico.webp",n:"Control de pie diabético",s:"Aunque no sientas molestias, el pie diabético necesita revisiones periódicas.",h:"Revisamos tus pies, cortamos las uñas con seguridad y te enseñamos a vigilarlos.",serv:"Pie diabético y tercera edad",prod:["crema-urea"]}
 ];
 
@@ -999,7 +1004,7 @@ $("#promoList").innerHTML = PROMOS.map(p => `<article class="promo"><div class="
 function verMolestia(i){
   const m = MOLESTIAS[i], prods = m.prod.map(id => PRODUCTOS.find(p=>p.id===id)).filter(Boolean);
   $("#tOp").innerHTML = MOLESTIAS.map((x,k) => `<button type="button" data-mol="${k}" aria-pressed="${k===i}"><img src="${x.img}" alt=""><span>${x.t}</span></button>`).join("");
-  $("#tRes").innerHTML = `<img src="${m.img}" alt=""><div><h3>${m.n}</h3><dl><div><dt>Cómo se nota</dt><dd>${m.s}</dd></div><div><dt>Qué hacemos</dt><dd>${m.h}</dd></div></dl>
+  $("#tRes").innerHTML = `<div><h3>${m.n}</h3><dl><div><dt>Cómo se nota</dt><dd>${m.s}</dd></div><div><dt>Qué hacemos</dt><dd>${m.h}</dd></div></dl>
   <div class="ctas"><a class="btn btn-light" href="#reservar" data-pick="${m.serv}">Reservar evaluación</a>${prods.length?`<a class="txt" href="#tienda" data-filter="${prods[0].cat}">Ver productos</a>`:""}</div>
   <p class="nota">${m.t==="Tengo diabetes" ? "Si tienes una herida, cambio de color o hinchazón en el pie, acude hoy mismo a un médico." : "Si tienes diabetes o una herida que no cierra, avísanos al reservar."}</p></div>`;
 }
