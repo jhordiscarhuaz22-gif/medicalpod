@@ -302,11 +302,11 @@
     .mbar .btn{flex:1;min-height:48px}
   }
   /* ===== Rediseño 2026: estilo clínica ===== */
-  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/pjs-400.woff2) format("woff2")}
-  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/pjs-500.woff2) format("woff2")}
-  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/pjs-600.woff2) format("woff2")}
-  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/pjs-700.woff2) format("woff2")}
-  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/pjs-800.woff2) format("woff2")}
+  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/pjs-400.woff2) format("woff2")}
+  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/pjs-500.woff2) format("woff2")}
+  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/pjs-600.woff2) format("woff2")}
+  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/pjs-700.woff2) format("woff2")}
+  @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/pjs-800.woff2) format("woff2")}
   :root{--sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:var(--sans)}
   body{font-size:16px;line-height:1.6;letter-spacing:-.005em}
   h1,h2,h3,h4{font-family:var(--sans);font-weight:800;letter-spacing:-.025em}
@@ -536,9 +536,86 @@
     .foot{padding-bottom:6rem}
   }
 
+
+  /* ===== Versión enero 2027: portada cercana, test, visita y tickets ===== */
+  .kicker{letter-spacing:0;text-transform:none;font-size:.95rem}
+  .avisob{background:var(--deep-2);color:#fff;text-align:center;font-size:.9rem;font-weight:600;padding:.55rem 5%}
+  .avisob a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+  .hero{background:var(--brand);color:var(--deep-2)}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:#53CCBE}
+  .hero::before{width:560px;height:560px;right:-60px;top:-150px}.hero::after{width:220px;height:220px;left:-110px;bottom:-90px}
+  .hero-grid{padding:3.6rem 0 0;align-items:end;gap:3rem}
+  .hero-txt{padding-bottom:3.6rem;align-self:center}
+  .hero h1{font-weight:800;font-size:clamp(2.35rem,4.9vw,4rem);line-height:1.04;letter-spacing:-.035em;max-width:14ch}
+  .hero .lead{color:#07332F;font-weight:500}
+  .hero .btn-main{background:var(--deep-2);flex-direction:column;gap:.1rem;min-height:62px;padding:.6rem 1.9rem;font-size:1.05rem}
+  .hero .btn-main small{font-weight:500;font-size:.8rem}
+  .hero .btn-main:hover{background:#062925}
+  .hero .btn-ghost{border-color:var(--deep-2);color:var(--deep-2);min-height:62px}.hero .btn-ghost:hover{background:var(--deep-2);color:#fff}
+  .hero-ph{overflow:visible;border:0;box-shadow:none;border-radius:0;max-width:470px;aspect-ratio:auto}
+  .hero-ph img{border-radius:240px 240px 0 0;height:560px;object-position:50% 0}
+  .hero-ph figcaption{left:-26px;bottom:38px;display:flex;gap:.8rem;align-items:center;border-radius:16px}
+  .hero-ph figcaption img{width:38px;height:42px;border-radius:0;object-fit:contain}
+  .hero-ph figcaption b{font-size:1.02rem}.hero-ph figcaption span{font-size:.86rem}
+  .next-t{color:var(--deep-2);letter-spacing:0;text-transform:none;font-size:.95rem}.next{color:var(--deep-2)}
+  .next li button{background:#fff;border-color:#fff;color:var(--deep-2);min-height:44px}.next li button:hover{background:var(--deep-2);border-color:var(--deep-2);color:#fff}
+  .cinta{background:var(--deep-2);color:#fff;overflow:hidden;padding:.95rem 0}
+  .cinta div{display:flex;width:max-content;animation:cinta 34s linear infinite}.cinta:hover div{animation-play-state:paused}
+  .cinta span{padding:0 1.7rem;font-weight:600;white-space:nowrap;border-right:1px solid #ffffff44}
+  @keyframes cinta{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.cinta div{animation:none}}
+
+  .test{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem}
+  .t-op{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+  .t-op button{min-height:104px;padding:1.1rem 1.2rem;text-align:left;font-weight:700;font-size:1.05rem;line-height:1.3;border:2px solid var(--line);border-radius:16px;background:#fff;transition:.15s}
+  .t-op button:hover{border-color:var(--brand)}.t-op button[aria-pressed=true]{background:#DDF4F0;border-color:var(--btn)}
+  .t-res{background:var(--deep);color:#fff;border-radius:22px;padding:clamp(1.5rem,3vw,2.4rem);display:flex;flex-direction:column;gap:1.1rem;justify-content:center}
+  .t-res h3{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15}.t-res dt{font-weight:700;color:#9FE3D8}.t-res dl{display:grid;gap:.9rem}
+  .t-res .ctas{align-items:center;gap:1rem 1.4rem}.t-res .txt{color:#fff}.t-res .nota{font-size:.88rem;color:#CDE8E3}
+
+  .pasos{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem;position:relative}
+  .pasos::before{content:"";position:absolute;left:28px;right:22%;top:28px;border-top:3px dashed var(--brand)}
+  .pasos li{position:relative}.pasos b{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--brand);color:var(--deep-2);font-size:1.4rem;font-weight:800;border:5px solid var(--tint);margin-bottom:.9rem}
+  .pasos li:last-child b{background:var(--deep);color:#fff}.pasos h3{font-size:1.2rem;margin-bottom:.35rem}.pasos p{color:var(--ink-2)}
+
+  .promos{background:#DDF4F0}
+  .promo-grid{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;gap:1rem;overflow:visible;padding:0}
+  .promo{display:grid;grid-template-columns:210px minmax(0,1fr) 250px;border:0;border-radius:20px;align-items:stretch}
+  .promo .ph{aspect-ratio:auto;min-height:170px}
+  .promo .ph img{position:absolute;inset:0}
+  .promo .bd{justify-content:center;padding:1.5rem 1.8rem}.promo .bd p{flex:none}.promo h3{font-size:1.5rem;font-weight:800}
+  .promo .val{color:var(--btn);font-weight:700;font-size:.92rem}
+  .promo .tk{position:relative;border-left:3px dashed #A9DAD3;padding:1.4rem 1.5rem;display:flex;flex-direction:column;justify-content:center;gap:.7rem}
+  .promo .tk::before,.promo .tk::after{content:"";position:absolute;left:-14px;width:25px;height:25px;border-radius:50%;background:#DDF4F0}.promo .tk::before{top:-13px}.promo .tk::after{bottom:-13px}
+  .promo .tk b{font-size:2.3rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--deep);white-space:nowrap}
+
+  #clinica{background:var(--brand);color:var(--deep-2)}
+  #clinica .intro,#clinica .pillars p,#clinica .kicker{color:#07332F}#clinica .intro{font-size:1.08rem}
+  #clinica h2{font-weight:800;font-size:clamp(2rem,3.8vw,3rem)}
+  .fin{background:var(--deep);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);margin-top:2.6rem;display:flex;flex-wrap:wrap;gap:1.4rem 3rem;align-items:center;justify-content:space-between}
+  .fin h2{font-weight:800;max-width:17ch}.fin p{color:#CDE8E3;margin-top:.5rem}
+  .flota{position:fixed;right:22px;bottom:22px;z-index:49;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -8px #0a3d38aa}
+  .map a.ver{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;color:var(--btn);text-decoration:underline}
+  .svc-card h3{font-size:1.12rem}
+  @media (max-width:1000px){
+    .hero-grid{padding-top:2.4rem;gap:.5rem}.hero-txt{padding-bottom:1.6rem}
+    .hero-ph{max-width:400px;aspect-ratio:auto}.hero-ph img{height:440px}.hero-ph figcaption{left:0}
+    .test{grid-template-columns:minmax(0,1fr)}
+    .pasos{grid-template-columns:minmax(0,1fr);gap:0}.pasos::before{left:28px;right:auto;top:30px;bottom:60px;border-top:0;border-left:3px dashed var(--brand)}
+    .pasos li{padding:0 0 1.6rem 78px;min-height:92px}.pasos b{position:absolute;left:0;top:0}
+  }
+  @media (max-width:820px){
+    .promo{grid-template-columns:minmax(0,1fr)}.promo .ph{min-height:0;aspect-ratio:16/9}
+    .promo .tk{border-left:0;border-top:3px dashed #A9DAD3}.promo .tk::before,.promo .tk::after{top:-14px;bottom:auto}.promo .tk::after{left:auto;right:-14px}.promo .tk::before{left:-14px}
+  }
+  @media (max-width:640px){
+    .flota{display:none}.t-op button{min-height:92px;padding:.9rem;font-size:.98rem}
+    .hero .ctas .btn{flex:1 1 100%}
+  }
 </style>
 </head>
 <body>
+<div class="avisob"><span id="avisoTxt">Atención de lunes a sábado</span> <a href="#reservar">Separar mi cita</a></div>
 
 <div class="topbar">
   <div class="wrap tb-in">
@@ -560,7 +637,7 @@
       <a href="#reservar">Reservar</a>
       <a href="#promos">Promociones</a>
       <a href="#tienda">Tienda</a>
-      <a href="#clinica">Nosotros</a>
+      <a href="#clinica">Conóceme</a>
       <a href="#contacto">Contacto</a>
     </div>
     <div class="nav-act">
@@ -573,35 +650,56 @@
 <header class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div class="hero-txt">
-      <span class="kicker">Podología clínica en Ate, Lima</span>
-      <h1>Experiencia y tecnología al servicio de tus pies</h1>
-      <p class="lead">Tratamos uñeros, hongos, callos, verrugas y pie diabético. Cada atención empieza con una evaluación y se realiza con instrumental esterilizado.</p>
+      <h1>¿Te duelen los pies? Te decimos qué tienes y cómo tratarlo</h1>
+      <p class="lead">Podología clínica en Ate para uñeros, hongos, callos, verrugas y pie diabético. Toda atención empieza con una evaluación.</p>
       <div class="ctas">
-        <a class="btn btn-main" href="#reservar">Reservar cita</a>
-        <a class="btn btn-ghost js-wa" href="#">Escribir por WhatsApp</a>
+        <a class="btn btn-main" href="#reservar">Reservar mi cita<small>Paquetes desde S/ 34.90, de lunes a viernes</small></a>
+        <a class="btn btn-ghost" href="#tratamientos">¿Qué molestia tengo?</a>
       </div>
-      <div class="next" aria-label="Próximos horarios disponibles">
-        <span class="next-t">Próximos horarios</span>
+      <div class="next" aria-label="Próximos horarios">
+        <span class="next-t">Elige tu horario más cercano:</span>
         <ul id="nextSlots"></ul>
       </div>
     </div>
     <figure class="hero-ph">
-      <img src="img/hero.webp" alt="La podóloga de MedicalPod atendiendo a una paciente en el consultorio" width="678" height="754" fetchpriority="high">
-      <figcaption><b class="js-hor-c"></b><span>Domingos con cita previa</span></figcaption>
+      <img src="img/control.webp" alt="Zeyda, podóloga de MedicalPod, sonriendo durante una atención" width="512" height="701" fetchpriority="high">
+      <figcaption><img src="img/logo.png" alt=""><span><b>Hola, soy Zeyda</b>Tu podóloga en MedicalPod</span></figcaption>
     </figure>
   </div>
 </header>
-
+<div class="cinta" aria-label="Por qué atenderte aquí"><div id="cinta"></div></div>
+<section id="tratamientos">
+  <div class="wrap">
+    <div class="head-c"><h2>¿Qué sientes en tus pies?</h2><p>Toca lo que más se parece y mira qué podría ser. Es una orientación: el diagnóstico lo hacemos en consulta.</p></div>
+    <div class="test"><div class="t-op" id="tOp" role="group" aria-label="Molestias"></div><div class="t-res" id="tRes" aria-live="polite"></div></div>
+  </div>
+</section>
+<section id="visita" class="tint">
+  <div class="wrap">
+    <div class="head-c"><h2>Así es tu visita</h2><p>Dura entre 30 y 60 minutos, según el tratamiento.</p></div>
+    <ol class="pasos">
+      <li><b>1</b><h3>Reservas</h3><p>Eliges día y hora en la web. Te confirmamos por WhatsApp.</p></li>
+      <li><b>2</b><h3>Te evaluamos</h3><p>Revisamos tus pies y te explicamos qué tienes.</p></li>
+      <li><b>3</b><h3>Te tratamos</h3><p>Con instrumental esterilizado y material de un solo uso.</p></li>
+      <li><b>4</b><h3>Te cuidas en casa</h3><p>Te llevas indicaciones claras y sabes si necesitas control.</p></li>
+    </ol>
+  </div>
+</section>
 <section id="servicios">
   <div class="wrap">
-    <div class="head-c"><span class="kicker">Servicios</span><h2>¿En qué te podemos ayudar?</h2><p>Antes de empezar te explicamos qué tienes y cómo lo vamos a tratar.</p></div>
+    <div class="head-c"><h2>¿En qué te podemos ayudar?</h2><p>Antes de empezar te explicamos qué tienes y cómo lo vamos a tratar.</p></div>
     <div class="svc-grid" id="svcList"></div>
   </div>
 </section>
-
+<section id="promos" class="promos">
+  <div class="wrap">
+    <div class="head-c"><h2>Elige tu paquete</h2><p>Válidos de lunes a viernes. Escríbenos para confirmar que la promoción sigue vigente.</p></div>
+    <div class="promo-grid" id="promoList"></div>
+  </div>
+</section>
 <section id="reservar">
   <div class="wrap">
-    <div class="head-c"><span class="kicker">Reserva en línea</span><h2>Reservar cita</h2><p>Completa el formulario. Al confirmar se abre WhatsApp con tus datos y te respondemos para dejar la cita lista.</p></div>
+    <div class="head-c"><h2>Reservar cita</h2><p>Completa el formulario. Al confirmar se abre WhatsApp con tus datos y te respondemos para dejar la cita lista.</p></div>
     <div class="book-grid">
       <form class="form card" id="bookForm" novalidate>
         <div class="block">
@@ -634,68 +732,20 @@
     </div>
   </div>
 </section>
-
-<section id="promos" class="promos">
-  <div class="wrap">
-    <div class="head-c"><span class="kicker">Promociones</span><h2>Paquetes podológicos</h2><p>Válidos de lunes a viernes. Escríbenos para confirmar que la promoción sigue vigente.</p></div>
-    <div class="promo-grid" id="promoList"></div>
-  </div>
-</section>
-
-<section id="tratamientos" class="tint">
-  <div class="wrap trat-grid">
-    <div>
-      <span class="kicker">Tratamientos</span>
-      <h2>¿Qué molestia tienes?</h2>
-      <p class="intro">Elige la que más se parece a lo que sientes. Es una orientación: el diagnóstico lo hacemos en consulta.</p>
-      <div class="acc" id="gAcc"></div>
-    </div>
-    <aside class="side">
-      <div class="card wa-card">
-        <h3>Reserva tu cita por WhatsApp</h3>
-        <p>Escríbenos y te damos el horario que mejor te acomode.</p>
-        <a class="btn btn-wa js-wa" href="#"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>Escribir ahora</a>
-        <dl>
-          <div><dt>Horario</dt><dd class="js-hor"></dd></div>
-          <div><dt>Dirección</dt><dd class="js-dir"></dd></div>
-          <div><dt>Teléfono</dt><dd class="js-tel"></dd></div>
-        </dl>
-      </div>
-    </aside>
-  </div>
-</section>
-
 <section class="shop" id="tienda">
   <div class="wrap">
-    <div class="head-c"><span class="kicker">Tienda</span><h2>Escoge tus productos</h2><p>Para el cuidado de tus pies en casa. Arma tu pedido y envíalo por WhatsApp; te confirmamos stock y total.</p></div>
+    <div class="head-c"><h2>Escoge tus productos</h2><p>Para el cuidado de tus pies en casa. Arma tu pedido y envíalo por WhatsApp; te confirmamos stock y total.</p></div>
     <div class="filters" id="filters"></div>
     <div class="catalog" id="catalog" tabindex="0" aria-label="Productos"></div>
     <div class="shop-foot"><span>Recojo en la clínica o delivery en Lima.</span><button class="txt js-open-cart">Ver mi pedido</button></div>
   </div>
 </section>
-
-<section id="preguntas" class="tint">
-  <div class="wrap faq-grid">
-    <div class="side"><span class="kicker">Preguntas</span><h2>Preguntas frecuentes</h2><p>Si tienes otra duda, escríbenos por WhatsApp.</p></div>
-    <div>
-      <details><summary>¿Necesito cita previa?</summary><p>Sí. Reserva en línea o por WhatsApp para atenderte sin esperas.</p></details>
-      <details><summary>¿Duele el tratamiento de un uñero?</summary><p>Depende de cada caso. Antes de empezar te explicamos el procedimiento y cómo cuidamos tu comodidad.</p></details>
-      <details><summary>¿Cuánto dura una atención?</summary><p>Entre 30 y 60 minutos, según el tratamiento.</p></details>
-      <details><summary>Tengo diabetes, ¿cada cuánto debo venir?</summary><p>Lo definimos en tu primera evaluación. En general se recomiendan controles periódicos.</p></details>
-      <details><summary>¿Cómo compro en la tienda?</summary><p>Agrega los productos a tu pedido, elige recojo o delivery y envíalo por WhatsApp. Te confirmamos stock, total y forma de pago.</p></details>
-      <details><summary>¿Hacen delivery?</summary><p class="js-delivery"></p></details>
-      <details><summary>¿Qué medios de pago aceptan?</summary><p class="js-pagos"></p></details>
-    </div>
-  </div>
-</section>
-
 <section id="clinica">
   <div class="wrap clin-grid">
     <figure class="clin-img"><img src="img/recepcion.webp" alt="Recepción de MedicalPod con el logo de la clínica" loading="lazy" width="522" height="500"></figure>
     <div>
-      <span class="kicker">Nosotros</span>
-      <h2>Te atiende una podóloga especialista</h2>
-      <p class="intro">En MedicalPod te atiende <b class="js-podologa"></b>, podóloga especialista en el cuidado integral de tus pies, con atención personalizada y con calidez.</p>
+            <h2>Hola, soy Zeyda y cuido tus pies</h2>
+      <p class="intro">Soy <b class="js-podologa"></b>, podóloga especialista. En MedicalPod te atiendo de forma personalizada y con calidez, desde un corte de uñas seguro hasta el control del pie diabético.</p>
       <ul class="pillars">
         <li><span class="pi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Instrumental esterilizado</h3><p>Esterilizamos el instrumental antes de cada paciente.</p></div></li>
         <li><span class="pi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M7 11V5a2 2 0 0 1 4 0v5M11 9V4a2 2 0 0 1 4 0v6M15 9a2 2 0 0 1 4 0v5a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-2-4a2 2 0 0 1 3.4-2L7 14"/></svg></span><div><h3>Material de un solo uso</h3><p>Guantes, campos y limas descartables en cada atención.</p></div></li>
@@ -704,10 +754,9 @@
     </div>
   </div>
 </section>
-
 <section id="galeria" class="tint">
   <div class="wrap">
-    <div class="head-c"><span class="kicker">Galería</span><h2>Así es MedicalPod</h2><p>Nuestro consultorio en Ate y el día a día de la atención.</p></div>
+    <div class="head-c"><h2>Así es MedicalPod</h2><p>Nuestro consultorio en Ate y el día a día de la atención.</p></div>
     <div class="gal">
       <figure class="g1"><img src="img/profilaxis.webp" alt="Profilaxis podal en MedicalPod" loading="lazy"></figure>
       <figure class="g2"><img src="img/unero.webp" alt="Tratamiento de uñero" loading="lazy"></figure>
@@ -718,11 +767,27 @@
     <p class="gal-more"><a class="btn btn-sec js-ig" href="#" target="_blank" rel="noopener">Ver más en Instagram</a></p>
   </div>
 </section>
-
+<section id="preguntas" class="tint">
+  <div class="wrap faq-grid">
+    <div class="side"><h2>Preguntas frecuentes</h2><p>Si tienes otra duda, escríbenos por WhatsApp.</p></div>
+    <div>
+      <details><summary>¿Necesito cita previa?</summary><p>Sí. Reserva en línea o por WhatsApp para atenderte sin esperas.</p></details>
+      <details><summary>¿Duele el tratamiento de un uñero?</summary><p>Depende de cada caso. Antes de empezar te explicamos el procedimiento y cómo cuidamos tu comodidad.</p></details>
+      <details><summary>¿Cuánto dura una atención?</summary><p>Entre 30 y 60 minutos, según el tratamiento.</p></details>
+      <details><summary>Tengo diabetes, ¿cada cuánto debo venir?</summary><p>Lo definimos en tu primera evaluación. En general se recomiendan controles periódicos.</p></details>
+      <details><summary>¿Cómo compro en la tienda?</summary><p>Agrega los productos a tu pedido, elige recojo o delivery y envíalo por WhatsApp. Te confirmamos stock, total y forma de pago.</p></details>
+      <details><summary>¿Hacen delivery?</summary><p class="js-delivery"></p></details>
+      <details><summary>¿Qué medios de pago aceptan?</summary><p class="js-pagos"></p></details>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="fin"><div><h2>Tus pies te llevan a todos lados. Dales una revisión.</h2><p class="js-hor"></p></div><div class="ctas"><a class="btn btn-light" href="#reservar">Reservar mi cita</a><a class="btn btn-wa js-wa" href="#">Escribir por WhatsApp</a></div></div>
+  </div>
+</section>
 <section id="contacto">
   <div class="wrap contact-grid">
     <div>
-      <span class="kicker">Contacto</span>
+      
       <h2>Visítanos en Ate</h2>
       <dl class="data">
         <div><dt>Dirección</dt><dd class="js-dir"></dd><div class="links"><a class="txt js-gmaps" target="_blank" rel="noopener" href="#">Google Maps</a><a class="txt js-waze" target="_blank" rel="noopener" href="#">Waze</a></div></div>
@@ -756,6 +821,7 @@
   </div>
 </footer>
 
+<a class="flota js-wa" href="#" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
 <div class="mbar"><a class="btn btn-main" href="#reservar">Reservar cita</a><a class="btn btn-wa js-wa" href="#">WhatsApp</a></div>
 
 <div class="scrim js-close-cart"></div>
@@ -798,18 +864,18 @@ const CLINICA = {
 
 /* =================================================================
    TIENDA — EDITA LOS PRODUCTOS AQUÍ
-   ⚠ Precios y presentaciones DE EJEMPLO: reemplázalos por los reales.
+   ⚠ Precios pendientes de confirmar (0 = "Consultar"). Presentaciones DE EJEMPLO.
    precio 0 = "Consultar".  destacado: texto corto opcional.
    ================================================================= */
 const PRODUCTOS = [
-  {id:"crema-urea",  nombre:"Crema hidratante con urea",        cat:"Hidratación", pres:"Pote 120 g",  precio:39.90, destacado:"Más pedido", desc:"Suaviza la piel seca y áspera. Uso diario."},
-  {id:"balsamo",     nombre:"Bálsamo reparador de talones",     cat:"Hidratación", pres:"Tubo 75 ml",  precio:34.90, destacado:"", desc:"Para talones agrietados. Aplicar por la noche."},
-  {id:"spray",       nombre:"Spray desodorante para pies",      cat:"Higiene",     pres:"Frasco 150 ml", precio:29.90, destacado:"", desc:"Frescura y control del olor en pies y calzado."},
-  {id:"talco",       nombre:"Talco para pies y calzado",        cat:"Higiene",     pres:"Frasco 100 g", precio:19.90, destacado:"", desc:"Ayuda a mantener los pies secos durante el día."},
-  {id:"plantillas",  nombre:"Plantillas de gel",                cat:"Protección",  pres:"Par, tallas 35–44", precio:45.00, destacado:"", desc:"Amortiguan la pisada en el uso diario."},
-  {id:"separadores", nombre:"Separadores de dedos de silicona", cat:"Protección",  pres:"Par",         precio:15.00, destacado:"", desc:"Evitan el roce entre dedos. Lavables."},
-  {id:"protector",   nombre:"Protector de juanete",             cat:"Protección",  pres:"Unidad",      precio:25.00, destacado:"", desc:"Reduce la presión del zapato sobre el juanete."},
-  {id:"kit",         nombre:"Kit de cortaúñas y lima",          cat:"Cuidado de uñas", pres:"Estuche", precio:49.90, destacado:"", desc:"Cortaúñas recto y lima para el cuidado en casa."}
+  {id:"crema-urea",  nombre:"Crema hidratante con urea",        cat:"Hidratación", pres:"Pote 120 g",  precio:0, destacado:"", desc:"Suaviza la piel seca y áspera. Uso diario."},
+  {id:"balsamo",     nombre:"Bálsamo reparador de talones",     cat:"Hidratación", pres:"Tubo 75 ml",  precio:0, destacado:"", desc:"Para talones agrietados. Aplicar por la noche."},
+  {id:"spray",       nombre:"Spray desodorante para pies",      cat:"Higiene",     pres:"Frasco 150 ml", precio:0, destacado:"", desc:"Frescura y control del olor en pies y calzado."},
+  {id:"talco",       nombre:"Talco para pies y calzado",        cat:"Higiene",     pres:"Frasco 100 g", precio:0, destacado:"", desc:"Ayuda a mantener los pies secos durante el día."},
+  {id:"plantillas",  nombre:"Plantillas de gel",                cat:"Protección",  pres:"Par, tallas 35–44", precio:0, destacado:"", desc:"Amortiguan la pisada en el uso diario."},
+  {id:"separadores", nombre:"Separadores de dedos de silicona", cat:"Protección",  pres:"Par",         precio:0, destacado:"", desc:"Evitan el roce entre dedos. Lavables."},
+  {id:"protector",   nombre:"Protector de juanete",             cat:"Protección",  pres:"Unidad",      precio:0, destacado:"", desc:"Reduce la presión del zapato sobre el juanete."},
+  {id:"kit",         nombre:"Kit de cortaúñas y lima",          cat:"Cuidado de uñas", pres:"Estuche", precio:0, destacado:"", desc:"Cortaúñas recto y lima para el cuidado en casa."}
 ];
 
 const SERVICIOS = [
@@ -841,8 +907,8 @@ const MOLESTIAS = [
   {t:"Uñas amarillas o gruesas",n:"Posibles hongos en las uñas",s:"Uñas amarillas, engrosadas, quebradizas o con mal olor.",h:"Limpiamos y fresamos la uña, indicamos el tratamiento y hacemos controles.",serv:"Hongos en uñas y piel",prod:["talco","spray"]},
   {t:"Piel dura que duele al pisar",n:"Callos y durezas",s:"Zonas de piel gruesa en la planta o los dedos que molestan al caminar.",h:"Retiramos la dureza y te orientamos sobre calzado y zonas de presión.",serv:"Callos y durezas",prod:["plantillas","crema-urea"]},
   {t:"Un punto duro en la planta",n:"Posible verruga plantar",s:"Un punto duro, a veces con puntitos negros, que duele al apretarlo.",h:"Confirmamos el diagnóstico y la tratamos por sesiones.",serv:"Verrugas plantares",prod:[]},
-  {t:"Talones secos o agrietados",n:"Talón agrietado",s:"Grietas y piel muy seca en el talón; a veces duelen o sangran.",h:"Retiramos las durezas e hidratamos la zona.",serv:"Podología general",prod:["balsamo","crema-urea"]},
-  {t:"Tengo diabetes",n:"Control de pie diabético",s:"Aunque no sientas molestias, el pie diabético necesita revisiones periódicas.",h:"Revisamos tus pies, cortamos las uñas con seguridad y te enseñamos a vigilarlos.",serv:"Pie diabético",prod:["crema-urea"]}
+  {t:"Talones secos o agrietados",n:"Talón agrietado",s:"Grietas y piel muy seca en el talón; a veces duelen o sangran.",h:"Retiramos las durezas e hidratamos la zona.",serv:"Profilaxis podal",prod:["balsamo","crema-urea"]},
+  {t:"Tengo diabetes",n:"Control de pie diabético",s:"Aunque no sientas molestias, el pie diabético necesita revisiones periódicas.",h:"Revisamos tus pies, cortamos las uñas con seguridad y te enseñamos a vigilarlos.",serv:"Pie diabético y tercera edad",prod:["crema-urea"]}
 ];
 
 /* ---------- Utilidades ---------- */
@@ -864,13 +930,20 @@ document.addEventListener("click", e => { if (!e.target.closest(".nav")) setMenu
 $("#svcList").innerHTML = SERVICIOS.map(([n,d,foto,ic]) => `<article class="svc-card"><div class="ph">${foto?`<img src="${foto}" alt="${n}" loading="lazy">`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS[ic]||""}</svg>`}</div><div class="bd"><h3>${n}</h3><p>${d}</p><a class="txt" href="#reservar" data-pick="${n}">Reservar cita</a></div></article>`).join("");
 
 /* ---------- Promociones ---------- */
-$("#promoList").innerHTML = PROMOS.map(p => `<article class="promo"><div class="ph"><img src="${p.img}" alt="${p.t}" loading="lazy"><span class="tag">${p.nota}</span></div><div class="bd"><h3>${p.t}</h3><p>${p.d}</p><div class="pr"><small>A solo</small><b>S/ ${p.precio}</b></div><a class="btn btn-main" target="_blank" rel="noopener" href="${waURL(`¡Hola MedicalPod! 👋 Vi en su página web la ${p.t} (S/ ${p.precio}). ¿Sigue vigente? Quisiera agendar una cita.`)}">Pedir esta promo</a></div></article>`).join("");
+$("#promoList").innerHTML = PROMOS.map(p => `<article class="promo"><div class="ph"><img src="${p.img}" alt="${p.t}" loading="lazy"></div><div class="bd"><h3>${p.t}</h3><p>${p.d}</p><span class="val">${p.nota}</span></div><div class="tk"><b>S/ ${p.precio}</b><a class="btn btn-main" target="_blank" rel="noopener" href="${waURL(`¡Hola MedicalPod! 👋 Vi en su página web: ${p.t} (S/ ${p.precio}). ¿Sigue vigente? Quisiera agendar una cita.`)}">Lo quiero</a></div></article>`).join("");
 
 /* ---------- Molestias ---------- */
-$("#gAcc").innerHTML = MOLESTIAS.map((m,i) => { const prods = m.prod.map(id => PRODUCTOS.find(p=>p.id===id)).filter(Boolean);
-  return `<details${i===0?" open":""}><summary><span>${m.t}<small>${m.n}</small></span></summary><div class="acc-b"><dl><div><dt>Cómo se nota</dt><dd>${m.s}</dd></div><div><dt>Qué hacemos</dt><dd>${m.h}</dd></div>${prods.length?`<div><dt>Para el cuidado en casa</dt><dd>${prods.map(p=>p.nombre).join(", ")}</dd></div>`:""}</dl>
-  <div class="ctas"><a class="btn btn-main" href="#reservar" data-pick="${m.serv}">Reservar evaluación</a>${prods.length?`<a class="txt" href="#tienda" data-filter="${prods[0].cat}">Ver productos</a>`:""}</div></div></details>`; }).join("");
-$("#gAcc").addEventListener("toggle", e => { if (e.target.open) $$("#gAcc details").forEach(d => { if (d!==e.target) d.open = false; }); }, true);
+function verMolestia(i){
+  const m = MOLESTIAS[i], prods = m.prod.map(id => PRODUCTOS.find(p=>p.id===id)).filter(Boolean);
+  $("#tOp").innerHTML = MOLESTIAS.map((x,k) => `<button type="button" data-mol="${k}" aria-pressed="${k===i}">${x.t}</button>`).join("");
+  $("#tRes").innerHTML = `<h3>${m.n}</h3><dl><div><dt>Cómo se nota</dt><dd>${m.s}</dd></div><div><dt>Qué hacemos</dt><dd>${m.h}</dd></div></dl>
+  <div class="ctas"><a class="btn btn-light" href="#reservar" data-pick="${m.serv}">Reservar evaluación</a>${prods.length?`<a class="txt" href="#tienda" data-filter="${prods[0].cat}">Ver productos</a>`:""}</div>
+  <p class="nota">${m.t==="Tengo diabetes" ? "Si tienes una herida, cambio de color o hinchazón en el pie, acude hoy mismo a un médico." : "Si tienes diabetes o una herida que no cierra, avísanos al reservar."}</p>`;
+}
+$("#tOp").addEventListener("click", e => { const b = e.target.closest("[data-mol]"); if (!b) return; const i = +b.dataset.mol; verMolestia(i); $(`[data-mol="${i}"]`).focus({preventScroll:true}); if (innerWidth < 1000) $("#tRes").scrollIntoView({behavior:"smooth",block:"nearest"}); });
+verMolestia(0);
+const CINTA = ["Instrumental esterilizado","Material de un solo uso","Ozono y láser","Podología infantil","Control de pie diabético","Productos para el cuidado en casa"];
+$("#cinta").innerHTML = [0,1,2,3].map(k => CINTA.map(x => `<span${k?' aria-hidden="true"':""}>${x}</span>`).join("")).join("");
 
 /* ---------- Tienda ---------- */
 const CATS = ["Todos", ...new Set(PRODUCTOS.map(p=>p.cat))];
@@ -899,7 +972,7 @@ function renderCart(){
   $("#cartBody").innerHTML = it.map(({p,q}) => `<div class="line"><div><b>${p.nombre}</b><small>${p.pres}, ${precioTxt(p)}</small></div>
     <div class="qty"><button data-q="${p.id}" data-d="-1" aria-label="Quitar uno">−</button><span>${q}</span><button data-q="${p.id}" data-d="1" aria-label="Agregar uno">+</button></div></div>`).join("");
   const total = it.reduce((a,{p,q}) => a + p.precio*q, 0);
-  $("#cTotal").textContent = soles(total);
+  $("#cTotal").textContent = total > 0 ? soles(total) : "Por confirmar";
   $("#cHint").textContent = (it.some(({p})=>!(p.precio>0)) ? "Algunos productos tienen precio a consultar. " : "") + "Te confirmamos stock, total y forma de pago por WhatsApp." + ($("#cEntrega").value==="Delivery" ? " El delivery se cobra aparte." : "");
 }
 function openCart(v){ document.body.classList.toggle("cart-open", v); $(".drawer").setAttribute("aria-hidden", !v); }
@@ -926,7 +999,7 @@ $("#sendOrder").addEventListener("click", () => {
   const it = items(), total = it.reduce((a,{p,q})=>a+p.precio*q,0);
   const L = ["¡Hola MedicalPod! 🛍️ Quiero hacer este pedido desde su tienda web:",""];
   it.forEach(({p,q}) => L.push(`- ${q} x ${p.nombre} (${p.pres})${p.precio>0 ? `: ${soles(p.precio*q)}` : ": precio a consultar"}`));
-  L.push("", `Total referencial: ${soles(total)}`, `Nombre: ${nombre}`, `Entrega: ${ent}${ent==="Delivery" ? `, ${dir}` : ""}`);
+  L.push("", `Total referencial: ${total > 0 ? soles(total) : "por confirmar"}`, `Nombre: ${nombre}`, `Entrega: ${ent}${ent==="Delivery" ? `, ${dir}` : ""}`);
   window.open(waURL(L.join("\n")), "_blank", "noopener"); toast("Abriendo WhatsApp con tu pedido");
 });
 renderCart();
@@ -945,7 +1018,7 @@ put(".js-mail", e => e.innerHTML = `<a href="mailto:${CLINICA.correo}">${CLINICA
 put(".js-mailto", e => e.href = "mailto:" + CLINICA.correo); put(".js-mail-t", e => e.textContent = CLINICA.correo);
 put(".js-fb", e => e.href = CLINICA.facebook); put(".js-tt", e => e.href = CLINICA.tiktok);
 put(".js-pagos", e => e.textContent = CLINICA.pagos); put(".js-delivery", e => e.textContent = CLINICA.delivery);
-$(".js-map").innerHTML = `<iframe src="https://maps.google.com/maps?q=${q}&output=embed" loading="lazy" title="Ubicación de MedicalPod"></iframe>`;
+$(".js-map").innerHTML = `<a class="ver" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">Abrir en Google Maps</a><iframe src="https://maps.google.com/maps?q=${q}&output=embed" loading="lazy" title="Ubicación de MedicalPod"></iframe>`;
 $("#yr").textContent = new Date().getFullYear();
 
 /* ================= RESERVA ================= */
@@ -994,6 +1067,7 @@ $("#dates").addEventListener("scroll", updateMonth, {passive:true}); updateMonth
     libres.slice(0, 1).forEach(m => res.push([i,m]));
   }
   const dia = i => i===0 ? "Hoy" : i===1 ? "Mañana" : `${DIAS[fechas[i].getDay()][0].toUpperCase()+DIAS[fechas[i].getDay()].slice(1)} ${fechas[i].getDate()}`;
+  if (res[0]) $("#avisoTxt").textContent = `Próximo horario: ${dia(res[0][0]).toLowerCase()}, ${fmtHora(res[0][1])}`;
   $("#nextSlots").innerHTML = res.slice(0,3).map(([i,m]) => `<li><button data-ns="${i},${m}"><b>${dia(i)}</b> ${fmtHora(m)}</button></li>`).join("");
   $("#nextSlots").addEventListener("click", e => { const b = e.target.closest("[data-ns]"); if (!b) return; const [i,m] = b.dataset.ns.split(",").map(Number);
     setFecha(i); setHora(m); $("#reservar").scrollIntoView({behavior:"smooth"}); setTimeout(()=>$("#nombre").focus({preventScroll:true}),600); });
