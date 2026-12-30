@@ -612,6 +612,65 @@
     .flota{display:none}.t-op button{min-height:92px;padding:.9rem;font-size:.98rem}
     .hero .ctas .btn{flex:1 1 100%}
   }
+
+  /* ===== Sin espacios vacíos: fotos, color y bloques completos ===== */
+  section{padding:3.6rem 0}
+  .head-c{margin-bottom:1.7rem;max-width:760px}.head-c h2{font-weight:800;font-size:clamp(1.9rem,3.6vw,2.8rem);letter-spacing:-.03em}
+  .nav .btn{white-space:nowrap}
+  .hero h1{max-width:16ch}
+  .hero-grid{align-items:stretch}.hero-ph{align-self:stretch;min-height:580px;margin-top:-1rem}
+  .hero-ph>img{position:absolute;inset:0;height:100%}
+  #tratamientos{background:#DDF4F0}
+  .test{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+  .t-op{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .t-op button{padding:0;overflow:hidden;display:flex;flex-direction:column;border:3px solid #fff;box-shadow:0 10px 24px -18px #0a3d38}
+  .t-op button img{width:100%;flex:1 1 130px;height:0;min-height:130px;object-fit:cover;display:block}
+  .t-op button span{flex:none;min-height:70px;line-height:1.25;display:flex;align-items:center;padding:.8rem .95rem;font-size:1rem}
+  .t-op button[aria-pressed=true]{background:var(--deep-2);color:#fff;border-color:var(--deep-2)}
+  .t-res{padding:0;overflow:hidden;justify-content:flex-start;gap:0}
+  .t-res>img{width:100%;flex:1 1 190px;min-height:190px;height:0;object-fit:cover;display:block}
+  .t-res>div{padding:clamp(1.3rem,2.4vw,1.9rem);display:flex;flex-direction:column;gap:.95rem}
+  #visita{background:#fff}.pasos li:nth-child(2)>img{object-position:50% 0}
+  #preguntas{padding-top:0}
+  .pasos{gap:1rem}.pasos::before{display:none}
+  .pasos li,.pasos li:last-child{border-radius:20px;overflow:hidden;background:var(--brand);color:var(--deep-2);padding:0;min-height:0;display:flex;flex-direction:column}
+  .pasos li:nth-child(even){background:var(--deep);color:#fff}
+  .pasos li>img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .pasos li>div{position:relative;padding:2.1rem 1.3rem 1.4rem}
+  .pasos b,.pasos li:last-child b{position:absolute;left:1.2rem;top:-29px;margin:0;background:#fff;color:var(--deep-2);border:0;box-shadow:0 6px 16px -6px #0a3d38}
+  .pasos h3{font-size:1.35rem;font-weight:800}.pasos p{color:inherit}
+  #servicios{background:var(--tint)}
+  .svc-card{background:#fff}
+  .book-grid{align-items:stretch;gap:1.4rem}
+  .lado{display:flex;flex-direction:column;gap:1.2rem}.lado .summary{position:static}
+  .lado .luego{background:var(--brand);color:var(--deep-2);border-radius:18px;padding:1.6rem}
+  .luego h3{font-size:1.35rem;font-weight:800;margin-bottom:.7rem}.luego ol{padding-left:1.2rem;display:grid;gap:.5rem;font-weight:500}.luego .btn{margin-top:1.1rem;width:100%}
+  .lado figure{flex:1;min-height:260px;position:relative;border-radius:18px;overflow:hidden}.lado figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .lado figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:#fff;border-radius:12px;padding:.75rem 1rem;font-weight:700;line-height:1.35}
+  .lado figcaption span{display:block;font-weight:500;font-size:.88rem;color:var(--ink-2)}
+  .catalog{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;padding:0;gap:1rem}
+  .pcard{display:flex;flex-direction:column}
+  .pcard .pic{height:auto;aspect-ratio:4/3;padding:0;overflow:hidden}.pcard .pic svg{width:100%;height:100%;display:block}
+  .pcard .pf{margin-top:auto}
+  .faq-grid{gap:2rem;align-items:stretch}
+  .faq-foto{position:relative;border-radius:22px;overflow:hidden;min-height:420px;display:flex;align-items:flex-end}
+  .faq-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+  .faq-foto div{position:relative;margin:14px;background:#fff;border-radius:16px;padding:1.2rem 1.3rem;width:100%}
+  .faq-foto h2{font-size:1.7rem;font-weight:800}.faq-foto p{color:var(--ink-2);margin:.35rem 0 .9rem}.faq-foto .btn{width:100%}
+  .fin{margin-top:1.6rem}
+  @media (max-width:1000px){
+    .hero-ph{min-height:0;margin-top:0;align-self:center}.hero-ph>img{position:static;height:440px}
+    .test{grid-template-columns:minmax(0,1fr)}
+    .pasos{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
+  @media (max-width:640px){
+    section{padding:2.7rem 0}
+    .t-op{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.t-op button span{font-size:.94rem;padding:.7rem .75rem}
+    .pasos{gap:.7rem}.pasos li>div{padding:1.8rem .9rem 1.1rem}.pasos b,.pasos li:last-child b{width:46px;height:46px;top:-23px;left:.8rem;font-size:1.2rem}.pasos h3{font-size:1.1rem}.pasos p{font-size:.92rem;line-height:1.45}
+    .catalog{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.pcard{padding:.7rem}.pcard .pf{flex-direction:column;align-items:stretch;gap:.5rem}.pcard .add{width:100%;min-height:44px}
+    .lado figure{min-height:220px}.faq-foto{min-height:400px}
+  }
 </style>
 </head>
 <body>
@@ -678,10 +737,10 @@
   <div class="wrap">
     <div class="head-c"><h2>Así es tu visita</h2><p>Dura entre 30 y 60 minutos, según el tratamiento.</p></div>
     <ol class="pasos">
-      <li><b>1</b><h3>Reservas</h3><p>Eliges día y hora en la web. Te confirmamos por WhatsApp.</p></li>
-      <li><b>2</b><h3>Te evaluamos</h3><p>Revisamos tus pies y te explicamos qué tienes.</p></li>
-      <li><b>3</b><h3>Te tratamos</h3><p>Con instrumental esterilizado y material de un solo uso.</p></li>
-      <li><b>4</b><h3>Te cuidas en casa</h3><p>Te llevas indicaciones claras y sabes si necesitas control.</p></li>
+      <li><img src="img/recepcion.webp" alt="Recepción de MedicalPod" loading="lazy"><div><b>1</b><h3>Reservas</h3><p>Eliges día y hora en la web. Te confirmamos por WhatsApp.</p></div></li>
+      <li><img src="img/atencion.webp" alt="Zeyda evaluando los pies de una paciente" loading="lazy"><div><b>2</b><h3>Te evaluamos</h3><p>Revisamos tus pies y te explicamos qué tienes.</p></div></li>
+      <li><img src="img/unero.webp" alt="Tratamiento en MedicalPod" loading="lazy"><div><b>3</b><h3>Te tratamos</h3><p>Con instrumental esterilizado y material de un solo uso.</p></div></li>
+      <li><img src="img/s-profilaxis.webp" alt="Pie después de la atención" loading="lazy"><div><b>4</b><h3>Te cuidas en casa</h3><p>Te llevas indicaciones claras y sabes si necesitas control.</p></div></li>
     </ol>
   </div>
 </section>
@@ -728,7 +787,11 @@
         <button class="btn btn-main submit" type="submit">Confirmar por WhatsApp</button>
         <p class="legal">La cita queda confirmada cuando te respondamos por WhatsApp. Usamos tus datos solo para agendar tu atención.</p>
       </form>
-      <aside class="card summary" aria-label="Resumen de tu cita"><h3>Resumen</h3><dl id="sum"></dl></aside>
+      <div class="lado">
+        <aside class="card summary" aria-label="Resumen de tu cita"><h3>Resumen</h3><dl id="sum"></dl></aside>
+        <div class="luego"><h3>¿Qué pasa después?</h3><ol><li>Se abre WhatsApp con tus datos ya escritos.</li><li>Tú tocas enviar.</li><li>Te respondemos para confirmar tu hora.</li></ol><a class="btn btn-main js-wa" href="#">Prefiero escribir directo</a></div>
+        <figure><img src="img/consultorio.webp" alt="Consultorio de MedicalPod" loading="lazy"><figcaption><span class="js-dir-short"></span>Te esperamos en el consultorio</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -737,7 +800,7 @@
     <div class="head-c"><h2>Escoge tus productos</h2><p>Para el cuidado de tus pies en casa. Arma tu pedido y envíalo por WhatsApp; te confirmamos stock y total.</p></div>
     <div class="filters" id="filters"></div>
     <div class="catalog" id="catalog" tabindex="0" aria-label="Productos"></div>
-    <div class="shop-foot"><span>Recojo en la clínica o delivery en Lima.</span><button class="txt js-open-cart">Ver mi pedido</button></div>
+    <div class="shop-foot"><span>Imágenes referenciales. Recojo en la clínica o delivery en Lima.</span><button class="txt js-open-cart">Ver mi pedido</button></div>
   </div>
 </section>
 <section id="clinica">
@@ -769,7 +832,7 @@
 </section>
 <section id="preguntas" class="tint">
   <div class="wrap faq-grid">
-    <div class="side"><h2>Preguntas frecuentes</h2><p>Si tienes otra duda, escríbenos por WhatsApp.</p></div>
+    <div class="faq-foto"><img src="img/podologa.webp" alt="Zeyda, podóloga de MedicalPod" loading="lazy"><div><h2>Preguntas frecuentes</h2><p>¿Tienes otra duda? Escríbeme.</p><a class="btn btn-wa js-wa" href="#">Preguntar por WhatsApp</a></div></div>
     <div>
       <details><summary>¿Necesito cita previa?</summary><p>Sí. Reserva en línea o por WhatsApp para atenderte sin esperas.</p></details>
       <details><summary>¿Duele el tratamiento de un uñero?</summary><p>Depende de cada caso. Antes de empezar te explicamos el procedimiento y cómo cuidamos tu comodidad.</p></details>
@@ -903,12 +966,12 @@ const PROMOS = [
   {t:"Paquete infantil", img:"img/p-infantil.webp", d:"Consulta + profilaxis completa para los más pequeños.", precio:"34.90", nota:"Solo de lunes a viernes"}
 ];
 const MOLESTIAS = [
-  {t:"Dolor al costado de la uña",n:"Posible uña encarnada (uñero)",s:"Dolor, enrojecimiento o hinchazón al costado de la uña, sobre todo en el dedo gordo.",h:"Retiramos la parte de la uña que se clava y te indicamos cómo evitar que vuelva.",serv:"Uñeros",prod:["kit"]},
-  {t:"Uñas amarillas o gruesas",n:"Posibles hongos en las uñas",s:"Uñas amarillas, engrosadas, quebradizas o con mal olor.",h:"Limpiamos y fresamos la uña, indicamos el tratamiento y hacemos controles.",serv:"Hongos en uñas y piel",prod:["talco","spray"]},
-  {t:"Piel dura que duele al pisar",n:"Callos y durezas",s:"Zonas de piel gruesa en la planta o los dedos que molestan al caminar.",h:"Retiramos la dureza y te orientamos sobre calzado y zonas de presión.",serv:"Callos y durezas",prod:["plantillas","crema-urea"]},
-  {t:"Un punto duro en la planta",n:"Posible verruga plantar",s:"Un punto duro, a veces con puntitos negros, que duele al apretarlo.",h:"Confirmamos el diagnóstico y la tratamos por sesiones.",serv:"Verrugas plantares",prod:[]},
-  {t:"Talones secos o agrietados",n:"Talón agrietado",s:"Grietas y piel muy seca en el talón; a veces duelen o sangran.",h:"Retiramos las durezas e hidratamos la zona.",serv:"Profilaxis podal",prod:["balsamo","crema-urea"]},
-  {t:"Tengo diabetes",n:"Control de pie diabético",s:"Aunque no sientas molestias, el pie diabético necesita revisiones periódicas.",h:"Revisamos tus pies, cortamos las uñas con seguridad y te enseñamos a vigilarlos.",serv:"Pie diabético y tercera edad",prod:["crema-urea"]}
+  {t:"Dolor al costado de la uña",img:"img/s-uneros.webp",n:"Posible uña encarnada (uñero)",s:"Dolor, enrojecimiento o hinchazón al costado de la uña, sobre todo en el dedo gordo.",h:"Retiramos la parte de la uña que se clava y te indicamos cómo evitar que vuelva.",serv:"Uñeros",prod:["kit"]},
+  {t:"Uñas amarillas o gruesas",img:"img/s-hongos.webp",n:"Posibles hongos en las uñas",s:"Uñas amarillas, engrosadas, quebradizas o con mal olor.",h:"Limpiamos y fresamos la uña, indicamos el tratamiento y hacemos controles.",serv:"Hongos en uñas y piel",prod:["talco","spray"]},
+  {t:"Piel dura que duele al pisar",img:"img/s-callos.webp",n:"Callos y durezas",s:"Zonas de piel gruesa en la planta o los dedos que molestan al caminar.",h:"Retiramos la dureza y te orientamos sobre calzado y zonas de presión.",serv:"Callos y durezas",prod:["plantillas","crema-urea"]},
+  {t:"Un punto duro en la planta",img:"img/s-verrugas.webp",n:"Posible verruga plantar",s:"Un punto duro, a veces con puntitos negros, que duele al apretarlo.",h:"Confirmamos el diagnóstico y la tratamos por sesiones.",serv:"Verrugas plantares",prod:[]},
+  {t:"Talones secos o agrietados",img:"img/p-renovados.webp",n:"Talón agrietado",s:"Grietas y piel muy seca en el talón; a veces duelen o sangran.",h:"Retiramos las durezas e hidratamos la zona.",serv:"Profilaxis podal",prod:["balsamo","crema-urea"]},
+  {t:"Tengo diabetes",img:"img/s-diabetico.webp",n:"Control de pie diabético",s:"Aunque no sientas molestias, el pie diabético necesita revisiones periódicas.",h:"Revisamos tus pies, cortamos las uñas con seguridad y te enseñamos a vigilarlos.",serv:"Pie diabético y tercera edad",prod:["crema-urea"]}
 ];
 
 /* ---------- Utilidades ---------- */
@@ -935,10 +998,10 @@ $("#promoList").innerHTML = PROMOS.map(p => `<article class="promo"><div class="
 /* ---------- Molestias ---------- */
 function verMolestia(i){
   const m = MOLESTIAS[i], prods = m.prod.map(id => PRODUCTOS.find(p=>p.id===id)).filter(Boolean);
-  $("#tOp").innerHTML = MOLESTIAS.map((x,k) => `<button type="button" data-mol="${k}" aria-pressed="${k===i}">${x.t}</button>`).join("");
-  $("#tRes").innerHTML = `<h3>${m.n}</h3><dl><div><dt>Cómo se nota</dt><dd>${m.s}</dd></div><div><dt>Qué hacemos</dt><dd>${m.h}</dd></div></dl>
+  $("#tOp").innerHTML = MOLESTIAS.map((x,k) => `<button type="button" data-mol="${k}" aria-pressed="${k===i}"><img src="${x.img}" alt=""><span>${x.t}</span></button>`).join("");
+  $("#tRes").innerHTML = `<img src="${m.img}" alt=""><div><h3>${m.n}</h3><dl><div><dt>Cómo se nota</dt><dd>${m.s}</dd></div><div><dt>Qué hacemos</dt><dd>${m.h}</dd></div></dl>
   <div class="ctas"><a class="btn btn-light" href="#reservar" data-pick="${m.serv}">Reservar evaluación</a>${prods.length?`<a class="txt" href="#tienda" data-filter="${prods[0].cat}">Ver productos</a>`:""}</div>
-  <p class="nota">${m.t==="Tengo diabetes" ? "Si tienes una herida, cambio de color o hinchazón en el pie, acude hoy mismo a un médico." : "Si tienes diabetes o una herida que no cierra, avísanos al reservar."}</p>`;
+  <p class="nota">${m.t==="Tengo diabetes" ? "Si tienes una herida, cambio de color o hinchazón en el pie, acude hoy mismo a un médico." : "Si tienes diabetes o una herida que no cierra, avísanos al reservar."}</p></div>`;
 }
 $("#tOp").addEventListener("click", e => { const b = e.target.closest("[data-mol]"); if (!b) return; const i = +b.dataset.mol; verMolestia(i); $(`[data-mol="${i}"]`).focus({preventScroll:true}); if (innerWidth < 1000) $("#tRes").scrollIntoView({behavior:"smooth",block:"nearest"}); });
 verMolestia(0);
@@ -950,11 +1013,24 @@ const CATS = ["Todos", ...new Set(PRODUCTOS.map(p=>p.cat))];
 let filtro = "Todos";
 $("#filters").innerHTML = CATS.map(c => `<button class="filter" data-cat="${c}" aria-pressed="${c===filtro}">${c}</button>`).join("");
 const precioTxt = p => p.precio > 0 ? soles(p.precio) : "Consultar";
+const T1="#147568",T2="#28B5A5",T3="#0A3D38",W="#fff",G="#CFE9E4";
+const som = (x,w) => `<ellipse cx="${x}" cy="132" rx="${w}" ry="6" fill="${T3}" opacity=".18"/>`;
+const marca = (x,y,c=W) => `<path d="M${x} ${y-10}s8 8.500 8 14a8 8 0 0 1-16 0c0-5.500 8-14 8-14z" fill="${c}"/>`;
+const DIBUJO = {
+  "crema-urea":`${som(100,62)}<path d="M46 74h108v44a13 13 0 0 1-13 13H59a13 13 0 0 1-13-13z" fill="${W}"/><path d="M128 74h26v44a13 13 0 0 1-13 13h-13z" fill="${G}"/><rect x="40" y="46" width="120" height="32" rx="8" fill="${T1}"/><path d="M52 52v20M66 52v20M80 52v20M94 52v20M108 52v20M122 52v20M136 52v20M149 52v20" stroke="${T3}" stroke-width="2" opacity=".4"/><rect x="62" y="88" width="60" height="30" rx="5" fill="${T2}"/>${marca(92,103)}`,
+  "balsamo":`${som(100,44)}<path d="M66 24h68l-9 82H75z" fill="${W}"/><path d="M112 24h22l-9 82h-13z" fill="${G}"/><rect x="63" y="18" width="74" height="10" rx="3" fill="${G}"/><rect x="73" y="104" width="54" height="28" rx="5" fill="${T1}"/><path d="M83 108v20M93 108v20M103 108v20M113 108v20" stroke="${T3}" stroke-width="2" opacity=".4"/><path d="M70 46h60l-4 36H74z" fill="${T2}"/>${marca(100,64)}`,
+  "spray":`${som(100,36)}<rect x="72" y="52" width="56" height="80" rx="9" fill="${W}"/><rect x="112" y="52" width="16" height="80" rx="8" fill="${G}"/><rect x="82" y="38" width="36" height="16" rx="4" fill="${T3}"/><path d="M78 20h40a7 7 0 0 1 7 7v13H92l-14-8z" fill="${T1}"/><rect x="72" y="74" width="56" height="34" fill="${T2}"/>${marca(100,91)}<g fill="${W}"><circle cx="62" cy="25" r="3.5"/><circle cx="50" cy="18" r="3"/><circle cx="50" cy="32" r="3"/><circle cx="37" cy="12" r="2.6"/><circle cx="37" cy="25" r="2.6"/><circle cx="37" cy="38" r="2.6"/></g>`,
+  "talco":`${som(100,40)}<path d="M70 50q30-14 60 0l4 72a10 10 0 0 1-10 10H76a10 10 0 0 1-10-10z" fill="${W}"/><path d="M116 45l14 5 4 72a10 10 0 0 1-10 10h-8z" fill="${G}"/><rect x="76" y="22" width="48" height="24" rx="8" fill="${T1}"/><g fill="${W}"><circle cx="90" cy="30" r="2.4"/><circle cx="100" cy="30" r="2.4"/><circle cx="110" cy="30" r="2.4"/></g><path d="M69 72h62l2 34H67z" fill="${T2}"/>${marca(100,89)}`,
+  "plantillas":`${som(100,64)}<g transform="rotate(-9 70 75)"><path d="M68 12c18 0 25 18 22 38-2 13-5 18-3 34 2 21-3 44-19 44s-22-18-20-40c1-16-5-24-6-40-1-22 9-36 26-36z" fill="${W}"/><path d="M68 24c11 0 14 12 12 24s-24 12-26-2 3-22 14-22z" fill="${T2}"/><ellipse cx="68" cy="108" rx="12" ry="14" fill="${T2}"/></g><g transform="translate(200 0) scale(-1 1) rotate(-9 70 75)"><path d="M68 12c18 0 25 18 22 38-2 13-5 18-3 34 2 21-3 44-19 44s-22-18-20-40c1-16-5-24-6-40-1-22 9-36 26-36z" fill="${W}"/><path d="M68 24c11 0 14 12 12 24s-24 12-26-2 3-22 14-22z" fill="${T1}"/><ellipse cx="68" cy="108" rx="12" ry="14" fill="${T1}"/></g>`,
+  "separadores":`${som(100,70)}<path d="M28 116V66a13 13 0 0 1 26 0v18a10 10 0 0 0 20 0V54a13 13 0 0 1 26 0v30a10 10 0 0 0 20 0V54a13 13 0 0 1 26 0v30a10 10 0 0 0 0 0v0a10 10 0 0 0 20 0V66" fill="none"/><path d="M28 104V62a12 12 0 0 1 24 0v16a9 9 0 0 0 18 0V48a12 12 0 0 1 24 0v30a9 9 0 0 0 18 0V48a12 12 0 0 1 24 0v30a9 9 0 0 0 18 0V62a12 12 0 0 1 24 0v42a26 26 0 0 1-26 26H54a26 26 0 0 1-26-26z" fill="${W}"/><path d="M28 104h150a26 26 0 0 1-26 26H54a26 26 0 0 1-26-26z" fill="${G}"/><path d="M36 64v30M78 50v36M120 50v36M162 64v30" stroke="${T2}" stroke-width="5" stroke-linecap="round"/>`,
+  "protector":`${som(102,50)}<ellipse cx="118" cy="40" rx="27" ry="19" fill="none" stroke="${W}" stroke-width="13"/><path d="M92 40c-26 12-42 34-40 58 2 22 20 34 42 32 28-2 46-22 48-46 1-14-2-24-8-32-12 9-30 6-42-12z" fill="${W}"/><path d="M134 52c6 8 9 18 8 32-2 24-20 44-48 46-10 1-19-1-26-6 34 2 62-26 58-70z" fill="${G}"/><ellipse cx="92" cy="90" rx="24" ry="22" fill="${T1}"/><ellipse cx="92" cy="90" rx="13" ry="12" fill="${T2}"/>`,
+  "kit":`${som(100,70)}<rect x="30" y="26" width="140" height="104" rx="14" fill="${T3}"/><rect x="38" y="34" width="124" height="88" rx="9" fill="${T1}"/><rect x="54" y="42" width="18" height="72" rx="7" fill="${W}"/><path d="M54 62h18M54 100h18" stroke="${G}" stroke-width="3"/><path d="M94 114V60q0-16 12-18 12 2 12 18v54" fill="none" stroke="${W}" stroke-width="8" stroke-linecap="round"/><path d="M92 48q14-12 28 0" stroke="${G}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M142 42l7 14v58h-14V56z" fill="${T2}"/><path d="M142 42l7 14h-14z" fill="${W}"/>`
+};
+const FONDO = {"Hidratación":"#8ADBD0","Higiene":"#53CCBE","Protección":"#28B5A5","Cuidado de uñas":"#8ADBD0"};
 function renderCatalog(){
   $$(".filter").forEach(b => b.setAttribute("aria-pressed", b.dataset.cat===filtro));
-  const IC = {"Hidratación":"gota","Higiene":"estrella","Protección":"escudo","Cuidado de uñas":"una"};
   $("#catalog").innerHTML = PRODUCTOS.filter(p => filtro==="Todos" || p.cat===filtro).map(p => `
-    <div class="pcard"><div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS[IC[p.cat]]||ICONOS.estrella}</svg>${p.destacado?`<small>${p.destacado}</small>`:""}</div>
+    <div class="pcard"><div class="pic" style="background:${FONDO[p.cat]||"#8ADBD0"}"><svg viewBox="0 0 200 150" role="img" aria-label="Dibujo de ${p.nombre}">${DIBUJO[p.id]||""}</svg>${p.destacado?`<small>${p.destacado}</small>`:""}</div>
     <h3>${p.nombre}</h3><p class="pres">${p.pres}</p><div class="pf"><span class="price">${precioTxt(p)}</span><button class="add" data-add="${p.id}">Agregar</button></div></div>`).join("");
 }
 $("#filters").addEventListener("click", e => { const b = e.target.closest(".filter"); if (b){ filtro = b.dataset.cat; renderCatalog(); } });
